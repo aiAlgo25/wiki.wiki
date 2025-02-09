@@ -1,6 +1,6 @@
 # Навигация
 
-[FAQ]()
+[FAQ](https://github.com/aiAlgo25/wiki/wiki/FAQ)
 
 [гайд как заливать лабы]()
 
