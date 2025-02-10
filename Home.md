@@ -6,4 +6,4 @@
 
 [ссылка на форму для записи]()
 
-[ссылка на таблицу с баллами]()
+[ссылка на таблицу с баллами](https://docs.google.com/spreadsheets/d/1wXq4seWVnY45E9a3anU8oaoHAYpxjz7nuNMgcCgyg-A/edit?gid=1209346890#gid=1209346890)
